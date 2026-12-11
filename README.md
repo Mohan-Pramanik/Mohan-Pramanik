@@ -125,69 +125,49 @@
 
 <!-- ================= 4. FEATURED PROJECTS ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:001B44,50:0A3A7A,100:001B44&height=56&text=FEATURED%20PROJECTS&fontSize=22&fontColor=00C8FF&fontAlignY=50&stroke=00C8FF&strokeWidth=1&animation=fadeIn" width="100%" alt="FEATURED PROJECTS" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:001B44,50:0A3A7A,100:001B44&height=48&text=FEATURED%20PROJECTS&fontSize=20&fontColor=00C8FF&stroke=00C8FF&strokeWidth=1" width="100%" alt="FEATURED PROJECTS" />
 </p>
 
-<!-- project: CivicPulse -->
-<table width="100%">
+<table align="center" width="100%">
   <tr>
-    <td>
-      <h3>🚨 CivicPulse &nbsp;<a href="https://civicpulse-v2.vercel.app/"><img src="https://img.shields.io/badge/%E2%96%B6%20LIVE%20DEMO-00C8FF?style=flat-square&labelColor=0B1F3A" alt="Live demo" /></a></h3>
-      <p><b>Crowdsourced civic issue reporting and resolution platform.</b><br />
-      <b>Problem</b> — Citizens often lack a transparent way to report and track civic problems.<br />
-      <b>Solution</b> — A platform where citizens report issues and departments manage resolution.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0B1F3A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Node.js-0B1F3A?style=flat-square&logo=nodedotjs&logoColor=8CC84B" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-0B1F3A?style=flat-square&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/MongoDB-0B1F3A?style=flat-square&logo=mongodb&logoColor=4DB33D" alt="MongoDB" />
-        <img src="https://img.shields.io/badge/React%20Leaflet-0B1F3A?style=flat-square&logo=leaflet&logoColor=199900" alt="React Leaflet" />
-        <img src="https://img.shields.io/badge/OpenStreetMap-0B1F3A?style=flat-square&logo=openstreetmap&logoColor=7EBC6F" alt="OpenStreetMap" />
-      </p>
-      <p><b>Key features</b> — Issue reporting • Photo upload • Location • Interactive map • Admin dashboard • Department management • Field officer workflow • Analytics • SOS • Status tracking<br />
-      <b>Status</b> — Deployed on Vercel</p>
+    <!-- ASHRAY -->
+    <td width="50%" align="center" valign="top">
+      <div align="right">
+        <a href="ashray-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
+      </div>
+      <h3>🏡 Ashray</h3>
+      <b>Property Rental Platform</b><br />
+      Full-stack rental platform where guests explore properties and hosts manage listings, with authentication and session management.<br />
+      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" height="26" alt="MongoDB, Express, React, Node.js" /><br />
+      <a href="https://github.com/Mohan-Pramanik/Ashray"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-0B1F3A?style=flat-square&logo=github&logoColor=white" alt="View Source Code" /></a>
+    </td>
+       <!-- CIVICPULSE -->
+    <td width="50%" align="center" valign="top">
+      <div align="right">
+        <a href="https://civicpulse-v2.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
+      </div>
+      <h3>🚨 CivicPulse</h3>
+      <b>Civic Issue Reporting Platform</b><br />
+      MERN-based platform to report civic issues using GPS and photos, with duplicate detection and resolution tracking.<br />
+      <img src="https://img.shields.io/badge/🏆_3rd_Place-Competition-00C8FF?style=flat-square&labelColor=0B1F3A" alt="3rd Place" /><br />
+      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" height="26" alt="MongoDB, Express, React, Node.js" /><br />
+      <a href="https://github.com/Mohan-Pramanik/civicpulse-v2"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-0B1F3A?style=flat-square&logo=github&logoColor=white" alt="View Source Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <!-- TODO APP -->
+    <td colspan="2" align="center" valign="top">
+      <div align="right">
+        <a href="todo-app-zeta-woad-39.vercel.app"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
+      </div>
+      <h3>📝 Todo App</h3>
+      <b>Task Management Application</b><br />
+      MERN-based app to organize daily tasks with date and time tracking, using Hooks and state management.<br />
+      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" height="26" alt="MongoDB, Express, React, Node.js" /><br />
+      <a href="https://github.com/Mohan-Pramanik/todo-app"><img src="https://img.shields.io/badge/VIEW_SOURCE_CODE-0B1F3A?style=flat-square&logo=github&logoColor=white" alt="View Source Code" /></a>
     </td>
   </tr>
 </table>
-
-<!-- Hidden: CivicPulse architecture diagram. Remove this comment wrapper to show it again.
-<details>
-<summary><b>🏗️ CivicPulse architecture</b></summary>
-
-```text
-        Citizen
-           │
-           ▼
-    React Frontend
-  (React Leaflet + OSM)
-           │
-           ▼
-      Express API
-           │
-           ▼
-        MongoDB
-           │
-           ├── Admin
-           ├── Department
-           └── Field Officer
-```
-
-</details>
--->
-
-<!-- project: Currency Converter -->
-<table width="100%">
-  <tr>
-    <td valign="top">
-      <h3>💱 Currency Converter</h3>
-      <p>Currency conversion web application.</p>
-      <p><img src="https://img.shields.io/badge/HTML-0B1F3A?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-0B1F3A?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS" /> <img src="https://img.shields.io/badge/JavaScript-0B1F3A?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></p>
-      <p>Built with vanilla JavaScript and an exchange-rate API.</p>
-    </td>
-  </tr>
-</table>
-
-
 
 <!-- ================= 5. GITHUB ANALYTICS ================= -->
 <p align="center">
