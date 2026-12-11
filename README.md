@@ -133,7 +133,7 @@
     <!-- ASHRAY -->
     <td width="50%" align="center" valign="top">
       <div align="right">
-        <a href="ashray-frontend.vercel.app"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
+        <a href="https://ashray-frontend.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
       </div>
       <h3>🏡 Ashray</h3>
       <b>Property Rental Platform</b><br />
@@ -158,7 +158,7 @@
     <!-- TODO APP -->
     <td colspan="2" align="center" valign="top">
       <div align="right">
-        <a href="todo-app-zeta-woad-39.vercel.app"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
+        <a href="https://todo-app-zeta-woad-39.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PREVIEW-00C8FF?style=flat-square&logo=vercel&logoColor=white" alt="Live Preview" /></a>
       </div>
       <h3>📝 Todo App</h3>
       <b>Task Management Application</b><br />
