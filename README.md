@@ -89,25 +89,30 @@
 <!-- stack cards: languages / frontend / backend / database / tools -->
 <table align="center" width="100%">
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="20%" valign="top">
       <img src="https://img.shields.io/badge/LANGUAGES-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Languages" /><br /><br />
-      <img src="https://skillicons.dev/icons?i=c,cpp,python,js&theme=dark" alt="C, C++, Python, JavaScript" />
+      <img src="https://skillicons.dev/icons?i=c,cpp,python&theme=dark" alt="C, C++, Python" />
+      <img src="https://skillicons.dev/icons?i=java,js&theme=dark" alt="Java, JavaScript" />
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="20%" valign="top">
       <img src="https://img.shields.io/badge/FRONTEND-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Frontend" /><br /><br />
-      <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="HTML, CSS, JavaScript, React" />
+      <div>
+         <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS, JavaScript" />
+         <img src="https://skillicons.dev/icons?i=bootstrap,react,tailwind&theme=dark" alt=" Tailwind CSS, Bootstrap, React" />
+     </div>
     </td>
-    <td align="center" width="20%">
-      <img src="https://img.shields.io/badge/BACKEND-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Backend" /><br /><br />
+    <td align="center" width="20%" valign="top">
+      <img src="https://img.shields.io/badge/BACKEND-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Backend"  /><br /><br />
       <img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js, Express.js" />
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="20%" valign="top">
       <img src="https://img.shields.io/badge/DATABASE-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Database" /><br /><br />
       <img src="https://skillicons.dev/icons?i=mongodb&theme=dark" alt="MongoDB" />
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="20%" valign="top">
       <img src="https://img.shields.io/badge/TOOLS-0B1F3A?style=for-the-badge&labelColor=0B1F3A&color=00C8FF" alt="Tools" /><br /><br />
-      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt=" Git, GitHub, VS Code" />
+      <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="  Docker" />
     </td>
   </tr>
 </table>
